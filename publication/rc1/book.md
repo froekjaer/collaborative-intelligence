@@ -1,9 +1,9 @@
-# Collaborative Intelligence
+# Collaborative Intelligence V2
 ## From individual assistance to accountable, reality-grounded collaboration
 
-**Public reading edition of the V2 RC1 research direction · 14 December 2026**
+**V2 RC1 — public research-candidate reading edition · 14 December 2026**
 
-This editorial volume expresses the publicly suitable substance of the research candidate. It is not a registered study, a claim of validated collaborative intelligence, or a normative release. Foundation v1.0 remains the programme baseline. Source documents and bibliography are identified at the end. Original review reports, personal material and restricted research records are excluded.
+V2 shifts the programme from an architectural aspiration to a falsifiable research agenda. It treats collaborative episodes, including refusals and failures, as the unit of analysis. Its central question is incremental benefit over the strongest feasible alternative, with total human burden and rights assessed independently. RC1 • Research candidate, not a validated release. Foundation v1.0 retained as reference. The frozen RC1 manuscript and private review records remain separate; this is a public editorial interpretation.
 
 # 1. Why scientific evaluation matters
 
@@ -76,6 +76,16 @@ Study B tests bounded delegation under equivalent obligations. A fair comparator
 Study C develops human-opportunity and learning measures. Adult participation, education, mentoring, employment and voluntary contribution are distinct settings. Participants select meaningful goals and accessible modalities. Full ordinary support remains available without participation. Research must measure actual influence, fatigue, recovery, employer or organiser appropriation, paid and unpaid time, and impacts on others. Essential accommodations must not be withdrawn for research. Qualified independent ethics and privacy review precede intervention.
 
 Study D compares independent outcome feedback with an established monitoring/runbook workflow. Separate known failure, observed genuine success, contested testimony and unobservable state. A dashboard may report completion without independent outcome evidence. Measure false success, genuine success recognition, abstention, correction and recovery. Reference missions are convenience cases; no live or production intervention is authorised by this research document.
+
+## RC1 decision rule and validation gates
+
+The flagship design must demonstrate meaningful superiority on correct disposition versus every eligible strong comparator with simultaneously controlled uncertainty bounds; material justification and total human effort are separate guardrails. If an upper bound excludes meaningful superiority for any strong comparator, withdraw the bounded flagship claim. Inconclusive intervals are not evidence of either success or defeat. Study B cannot rescue a failed Study A; a failed distinctive mechanism must be retired for its registered population. Rights failures stop the affected intervention.
+
+For bounded delegation, common contracts must precede independent baseline parity, synthetic workloads and distributed simulation. Compare identical entitlements, request identity, action binding, trusted time assumptions, revocation, crash recovery and external effects. Where both mature implementations prevent the same prohibited states, compare valid completion, availability, maintenance and burden rather than claiming an impossible reduction below zero.
+
+For participant opportunity, co-design observable measures of agenda control, informed choice, effective refusal, correction and exit, and participant-controlled usable time. Separate assisted capability from delayed transfer. Preserve essential assistance and accessible non-participation.
+
+Release gates remain open: independent disciplinary and affected-party review; registered design with meaningful margins, parity and ethics; bounded technical tests; independent reference mission evidence including negative cases; separate semantic admission; publication provenance and permissions. Successful local fixtures do not close these gates.
 
 # 7. A candidate collaboration method
 

@@ -1,24 +1,24 @@
 {
-  "title": "Collaborative Intelligence",
+  "title": "Collaborative Intelligence V2",
   "role": "01 / Research programme",
   "color": "#2775B8",
   "accent": "#7DD3FC",
-  "tagline": "Better outcomes through accountable human\u2013AI collaboration",
-  "status": "V2 RC1 \u2014 research candidate",
-  "foundation": "Foundation v1.0 remains the public baseline",
-  "lead": "When does collaboration actually improve understanding, decisions and human opportunities? An evidence-led research programme that makes collaboration testable \u2014 and accepts simpler alternatives when they work better.",
+  "tagline": "From individual assistance to accountable, reality-grounded collaboration",
+  "status": "V2 RC1 — research candidate",
+  "foundation": "RC1 • Research candidate, not a validated release. Foundation v1.0 retained as reference.",
+  "lead": "V2 investigates when people, AI and institutions can achieve better justified outcomes together. Six candidate mechanisms, eight falsifiable hypotheses and four comparative studies make the ambition testable without making human rights conditional on performance.",
   "points": [
     [
-      "A question, not a promise",
-      "Compare integrated workflows with the strongest feasible alternative. Every assigned episode belongs in the evaluation, including failures."
+      "From assistance to collaboration",
+      "Measure complementarity, grounding, dissent, learning, effective authority and feedback against the strongest feasible alternatives."
     ],
     [
-      "Human opportunity",
-      "Dignity, voluntary participation, accessibility, meaningful choice and enduring assistance never depend on measured productivity."
+      "Human opportunity and freedom",
+      "Design with affected people; preserve dignity, choice, accessibility, privacy and the right to decline, regardless of productivity."
     ],
     [
-      "Evidence before agreement",
-      "Separate augmentation from synergy, establish independent outcome checks, record repair burden and preserve negative findings."
+      "A programme that can lose",
+      "Separate human augmentation from synergy; test all eight hypotheses with matched resources and publish failures as well as benefits."
     ]
   ],
   "sources": [
@@ -39,7 +39,7 @@
       "https://doi.org/10.1111/tops.12679"
     ],
     [
-      "Human\u2013AI synergy, 2024",
+      "Human–AI synergy, 2024",
       "https://doi.org/10.1038/s41562-024-02024-1"
     ],
     [
@@ -55,17 +55,17 @@
   "source_commit": "fab97b53598a6e2e0e22895e33f379ee24e7d225",
   "peers": [
     [
-      "Collaborative Intelligence",
+      "Collaborative Intelligence V2",
       "https://froekjaer.github.io/collaborative-intelligence/",
       "Research programme: questions, tests and evidence"
     ],
     [
-      "Mission Framework",
+      "Mission Framework V2",
       "https://froekjaer.github.io/mission-framework/",
       "Semantic and governance foundation"
     ],
     [
-      "Mission Platform",
+      "Mission Platform V2",
       "https://froekjaer.github.io/Mission-Platform/",
       "Implementation and experimental environment"
     ]

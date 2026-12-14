@@ -1,26 +1,26 @@
-# Executive summary
+# Collaborative Intelligence V2 — Executive summary
 
 **V2 RC1 — research candidate**
 
-When does collaboration actually improve understanding, decisions and human opportunities? An evidence-led research programme that makes collaboration testable — and accepts simpler alternatives when they work better.
+V2 investigates when people, AI and institutions can achieve better justified outcomes together. Six candidate mechanisms, eight falsifiable hypotheses and four comparative studies make the ambition testable without making human rights conditional on performance.
 
-## What matters
+## What V2 proposes
 
-### A question, not a promise
+### From assistance to collaboration
 
-Compare integrated workflows with the strongest feasible alternative. Every assigned episode belongs in the evaluation, including failures.
+Measure complementarity, grounding, dissent, learning, effective authority and feedback against the strongest feasible alternatives.
 
-### Human opportunity
+### Human opportunity and freedom
 
-Dignity, voluntary participation, accessibility, meaningful choice and enduring assistance never depend on measured productivity.
+Design with affected people; preserve dignity, choice, accessibility, privacy and the right to decline, regardless of productivity.
 
-### Evidence before agreement
+### A programme that can lose
 
-Separate augmentation from synergy, establish independent outcome checks, record repair burden and preserve negative findings.
+Separate human augmentation from synergy; test all eight hypotheses with matched resources and publish failures as well as benefits.
 
-## Decision and limits
+## Status and decision
 
-Foundation v1.0 remains the public baseline. The V2 programme is a research and project-alignment candidate. Further independent review and comparative evaluation are required before normative adoption, operational assurance or efficacy claims. Public editorial summary; canonical sources remain authoritative.
+RC1 • Research candidate, not a validated release. Foundation v1.0 retained as reference. Independent review and comparative evaluation are required before normative adoption, operational assurance or efficacy claims.
 
 ## Sources
 

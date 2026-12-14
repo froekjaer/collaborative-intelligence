@@ -1,5 +1,11 @@
 # Collaborative Intelligence
 
+> **V2 RC1 — current public reading edition (research candidate)**
+>
+> [V2 website](https://froekjaer.github.io/collaborative-intelligence/) · [Executive summary](publication/rc1/executive-summary.md) · [Book](publication/rc1/book.md) · [PowerPoint](publication/rc1/presentation.pptx)
+>
+> The V2 candidate is the primary public presentation. The Foundation material below remains the existing authoritative baseline; RC1 does not itself adopt new canonical semantics or establish empirical or operational validation.
+
 **Foundation Release v1.0**
 
 Collaborative Intelligence is an open research programme examining how people, artificial intelligence and governed systems may improve understanding and action together in ways that remain transparent, accountable, contestable and reproducible.

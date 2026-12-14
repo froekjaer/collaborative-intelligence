@@ -1,10 +1,10 @@
 {
-  "title": "Collaborative Intelligence",
+  "title": "Collaborative Intelligence V2",
   "role": "01 / Research programme",
-  "status": "V2 RC1 \u2014 research candidate",
+  "status": "V2 RC1 — research candidate",
   "color": "#2775B8",
   "accent": "#7DD3FC",
-  "tagline": "Better outcomes through accountable human\u2013AI collaboration",
+  "tagline": "From individual assistance to accountable, reality-grounded collaboration",
   "source": "https://github.com/froekjaer/collaborative-intelligence/blob/fab97b53598a6e2e0e22895e33f379ee24e7d225/README.md",
   "sources": [
     [
@@ -24,7 +24,7 @@
       "https://doi.org/10.1111/tops.12679"
     ],
     [
-      "Human\u2013AI synergy, 2024",
+      "Human–AI synergy, 2024",
       "https://doi.org/10.1038/s41562-024-02024-1"
     ],
     [
@@ -38,92 +38,92 @@
   ],
   "deck": [
     [
-      "The research question",
-      "When does collaboration improve outcomes?",
+      "What V2 changes",
+      "A testable research programme, not a universal collaboration law",
       [
         [
-          "Purpose",
-          "Improve justified understanding and decisions."
+          "Scope",
+          "Include every assigned episode, including non-completion."
         ],
         [
-          "Human opportunity",
-          "Expand meaningful options without making rights conditional."
+          "Six mechanisms",
+          "Competence, grounding, dissent, learning, authority and reality feedback."
         ],
         [
-          "Testability",
-          "Measure the advantage over credible alternatives."
+          "Human value",
+          "Opportunity and rights are not conditional on synergy."
         ]
       ]
     ],
     [
-      "Augmentation and synergy differ",
-      "External literature cautions against universal synergy",
+      "Augmentation is not synergy",
+      "The strongest comparator matters",
       [
         [
-          "Augmentation",
-          "Compare the team with a human working alone."
+          "2024 evidence",
+          "Average augmentation +0.64; synergy −0.23 (Hedges’ g)."
         ],
         [
-          "Synergy",
-          "Compare the team with the stronger standalone performer."
+          "2026 preprint",
+          "Augmentation +0.53; synergy −0.35; different effect sets."
         ],
         [
-          "Design implication",
-          "Test task-specific capability, feedback and burden."
+          "Implication",
+          "Compare strong human, AI and ordinary structured workflows."
         ]
       ]
     ],
     [
-      "Six candidate mechanisms",
-      "Each has a rival explanation",
+      "Eight hypotheses",
+      "Four study streams; separate outcomes",
       [
         [
-          "Complementarity",
-          "Allocate by measured competence."
+          "H1 / H2 / H6",
+          "Decision quality, dissent and resource-aware routing."
         ],
         [
-          "Grounding and dissent",
-          "Share state, repair misunderstandings and challenge claims."
+          "H3 / H4 / H7",
+          "Learning, meaningful participation and usable time."
         ],
         [
-          "Learning and authority",
-          "Measure transfer, actual control and outcome feedback."
+          "H5 / H8",
+          "Real outcome feedback and bounded delegation."
         ]
       ]
     ],
     [
-      "Four coordinated studies",
-      "Independent comparison before validation",
+      "A programme that can lose",
+      "A critic-designed alternative is part of the flagship test",
       [
         [
-          "A \u2014 Decision quality",
-          "Matched ordinary workflows, strong AI and critic-designed controls."
+          "Fair test",
+          "Matched information, compute, time and tools."
         ],
         [
-          "B \u2014 Delegation",
-          "Mature cumulative controls and equivalent entitlements."
+          "Evidence",
+          "Independent tasks, blind grading, all assignments, uncertainty."
         ],
         [
-          "C / D \u2014 People and reality",
-          "Opportunity, learning, usable time, verified outcomes."
+          "Defeat",
+          "A simpler equivalent or better approach may retire the claim."
         ]
       ]
     ],
     [
-      "The programme can lose",
-      "A negative result is a valuable result",
+      "One programme, three responsibilities",
+      "RC1 is a research candidate, not a canonical release",
       [
         [
-          "Fair comparison",
-          "Freeze tasks, budgets, margins and independent graders."
+          "CI",
+          "Research questions, experiments and independent evidence."
         ],
         [
-          "Failure condition",
-          "A simpler comparator matches or outperforms the proposed method."
+          "Mission Framework",
+          "Normative meaning and accountable decisions."
         ],
         [
-          "Status",
-          "RC1 is a research candidate. Empirical and human review gates remain open."
+          "Mission Platform",
+          "Implementation and test environment; publish negative findings."
         ]
       ]
     ]
