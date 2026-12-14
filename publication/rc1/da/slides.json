@@ -1,0 +1,196 @@
+{
+  "title": "Collaborative Intelligence V2",
+  "role": "01 / Forskningsprogram",
+  "status": "V2 RC1 – forskningskandidat",
+  "color": "#2775B8",
+  "accent": "#7DD3FC",
+  "tagline": "Fra individuel assistance til ansvarligt samarbejde",
+  "source": "https://github.com/froekjaer/collaborative-intelligence/blob/fab97b53598a6e2e0e22895e33f379ee24e7d225/README.md",
+  "sources": [
+    [
+      "Programme baseline",
+      "https://github.com/froekjaer/collaborative-intelligence/blob/fab97b53598a6e2e0e22895e33f379ee24e7d225/README.md"
+    ],
+    [
+      "Authority map",
+      "https://github.com/froekjaer/collaborative-intelligence/blob/fab97b53598a6e2e0e22895e33f379ee24e7d225/AI_CONTEXT.md"
+    ],
+    [
+      "Hybrid intelligence",
+      "https://doi.org/10.1109/MC.2020.2996587"
+    ],
+    [
+      "COHUMAIN",
+      "https://doi.org/10.1111/tops.12679"
+    ],
+    [
+      "Human–AI synergy, 2024",
+      "https://doi.org/10.1038/s41562-024-02024-1"
+    ],
+    [
+      "AutoAnalysis, 2026 preprint",
+      "https://arxiv.org/abs/2610.42001"
+    ],
+    [
+      "Correlated errors",
+      "https://proceedings.mlr.press/v267/kim25e.html"
+    ],
+    [
+      "Capacity-adapted participation — research proposal",
+      "https://github.com/froekjaer/collaborative-intelligence/blob/84b51789a060007d86ed8443f7c02887cdde6632/research/CAPACITY_ADAPTED_PARTICIPATION_01.md"
+    ],
+    [
+      "Neuroinclusion and youth capabilities — research proposal",
+      "https://github.com/froekjaer/collaborative-intelligence/blob/84b51789a060007d86ed8443f7c02887cdde6632/research/NEUROINCLUSION_YOUTH_CAPABILITIES_01.md"
+    ],
+    [
+      "VIVE: Handicap og beskæftigelse 2025 (1. december 2026)",
+      "https://www.vive.dk/da/udgivelser/handicap-og-beskaeftigelse-2025-qz552dnz/"
+    ],
+    [
+      "Borger.dk: Hvem kan få fleksjob?",
+      "https://www.borger.dk/arbejde-dagpenge-ferie/Fleksjob-loentilskud-for-foertidspensionister-revalidering/hvem-kan-faa-fleksjob"
+    ],
+    [
+      "Borger.dk: Sygedagpenge, hvis du er lønmodtager",
+      "https://www.borger.dk/arbejde-dagpenge-ferie/Dagpenge-kontanthjaelp-og-sygedagpenge/sygedagpenge/sygedagpenge-hvis-du-er-loenmodtager"
+    ],
+    [
+      "STAR: Handicapkompenserende ordninger",
+      "https://star.dk/da/indsatser/handicapomraadet/handicapkompenserende-ordninger"
+    ],
+    [
+      "Børne- og Undervisningsministeriet: Introduktion til AMU og individuel kompetencevurdering",
+      "https://uvm.dk/uddannelse-til-voksne/arbejdsmarkedsuddannelser/hvad-og-hvor/introduktion-til-amu/"
+    ]
+  ],
+  "deck": [
+    [
+      "V2: et forskningsprogram",
+      "Samarbejde skal vise sin værdi",
+      [
+        [
+          "Formål",
+          "Bedre forståelse, beslutninger og selvvalgte muligheder."
+        ],
+        [
+          "Metode",
+          "Seks mekanismer, otte hypoteser og fire studier."
+        ],
+        [
+          "Rettigheder",
+          "Deltagelse er frivillig, også når den ikke øger produktivitet."
+        ]
+      ]
+    ],
+    [
+      "Danske muligheder",
+      "På egne præmisser: midlertidige og varige udfordringer",
+      [
+        [
+          "Arbejdsmarked",
+          "Frivillig deltid, gradvis tilbagevenden eller fleksible roller."
+        ],
+        [
+          "Udfoldelse",
+          "Læring, kreativitet, mentorroller, fællesskab og hvile."
+        ],
+        [
+          "Støtte",
+          "Byg på eksisterende danske tilbud og personens valg."
+        ]
+      ]
+    ],
+    [
+      "Danmark: muligheder og rammer",
+      "Kilder: VIVE 2025, borger.dk, STAR og Undervisningsministeriet",
+      [
+        [
+          "Beskæftigelsesgab",
+          "57 % med handicap mod 85 % uden i 2025 (VIVE); ikke AI-effekt."
+        ],
+        [
+          "Eksisterende tilbud",
+          "Deltid, fleksjob, hjælpemidler, personlig assistance og AMU."
+        ],
+        [
+          "Individuel afklaring",
+          "Midlertidige og varige forhold adskilles; ingen automatisk visitation."
+        ]
+      ]
+    ],
+    [
+      "Med AI er ikke altid bedre",
+      "Skeln mellem forbedring og synergi",
+      [
+        [
+          "2024",
+          "I gennemsnit +0,64 mod menneske alene, −0,23 mod stærkeste."
+        ],
+        [
+          "2026 præprint",
+          "+0,53 og −0,35 på forskellige effektgrundlag."
+        ],
+        [
+          "Konsekvens",
+          "Sammenlign med stærke menneske-, AI- og ordinære workflows."
+        ]
+      ]
+    ],
+    [
+      "Otte hypoteser",
+      "Mål særskilte effekter",
+      [
+        [
+          "H1/H2/H6",
+          "Kvalitet, kritik og opgaverouting."
+        ],
+        [
+          "H3/H4/H7",
+          "Læring, deltagelse og selvbestemt brugbar tid."
+        ],
+        [
+          "H5/H8",
+          "Virkelige resultater og afgrænset delegation."
+        ]
+      ]
+    ],
+    [
+      "En afgørende test",
+      "Metoden skal kunne afvises",
+      [
+        [
+          "Sammenligning",
+          "Samme information, værktøjer, tid og ressourcer."
+        ],
+        [
+          "Evidens",
+          "Uafhængige opgaver, blind bedømmelse og alle tildelinger."
+        ],
+        [
+          "Afvisning",
+          "Foretræk en enklere, tilsvarende eller bedre metode."
+        ]
+      ]
+    ],
+    [
+      "Tre ansvarsområder",
+      "RC1 er en forskningskandidat",
+      [
+        [
+          "CI",
+          "Forskningsspørgsmål, eksperimenter og evidens."
+        ],
+        [
+          "Framework",
+          "Normativ semantik og ansvar."
+        ],
+        [
+          "Platform",
+          "Implementerings- og testmiljø; også negative resultater."
+        ]
+      ]
+    ]
+  ],
+  "language": "da"
+}
