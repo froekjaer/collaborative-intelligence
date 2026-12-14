@@ -4,6 +4,8 @@
 >
 > [V2 website](https://froekjaer.github.io/collaborative-intelligence/) · [Executive summary](publication/rc1/executive-summary.md) · [Book](publication/rc1/book.md) · [PowerPoint](publication/rc1/presentation.pptx)
 >
+> [AI for human opportunity: participation on your own terms](https://froekjaer.github.io/collaborative-intelligence/book/#ai-for-human-opportunity-participation-on-your-own-terms) — work, learning, creative expression and personal agency.
+>
 > The V2 candidate is the primary public presentation. The Foundation material below remains the existing authoritative baseline; RC1 does not itself adopt new canonical semantics or establish empirical or operational validation.
 
 **Foundation Release v1.0**

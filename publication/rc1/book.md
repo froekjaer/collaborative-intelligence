@@ -103,6 +103,41 @@ The method is not evidence of superiority. Avoid unnecessary records; scale prov
 
 # 8. Human value and pluralism
 
+### AI for human opportunity: participation on your own terms
+
+**The ambition is to expand the choices available to people, not to extract more work from them.** A person can have expertise, creativity and aspirations while facing constraints caused by chronic illness, disability, neurodivergence, fatigue, caregiving, inaccessible communication or rigid employment conditions. Competence, available capacity, willingness and opportunity are distinct. None can be inferred from a diagnostic label or an attendance record.
+
+Collaborative Intelligence V2 investigates how AI can support entry into, retention in, or return to the labour market where that is the person's own goal. It also includes education, creative expression, mentorship, volunteering, civic life, social belonging and rest. These are equally legitimate personal goals; participation is never a condition of dignity or support. The system should adapt to the person, and organisations must adapt their work, not merely supply software.
+
+#### Practical patterns to investigate
+
+| Barrier or aspiration | Optional AI and environmental support |
+|---|---|
+| Fluctuating energy or availability | The person sets a changeable capacity envelope; AI helps split chosen work into small, pausable contributions, recover context and prepare a handover. The team agrees realistic deadlines and a backup rather than relying on constant availability. |
+| Inaccessible conventional recruitment | Offer accessible demonstrations of relevant skills, alternative formats and support with understanding role requirements or preparing an application; retain fair human selection and accommodation. Do not use AI to rank people by inferred health or personality. |
+| Communication or executive-function barriers | Optional voice, text, translation, summarisation, reminders and clear next steps; support preferences are chosen, not inferred, and prompts can be silenced or changed. |
+| Learning and career development | Guided practice, accessible explanations and intergenerational mentoring, with continued assistance where chosen. Assess transfer only when it matters to the person's own goal or legitimate safety requirement. |
+| Experienced people unable to sustain a conventional role | Explore flexible paid advisory work, bounded review, peer support or mentoring led by the individual, with agreed responsibilities and compensation. Unpaid contributions must not replace jobs that should be paid. |
+| Personal expression and everyday agency | Help an individual communicate ideas, develop art or writing, navigate information, organise practical commitments or pursue a chosen interest. Freed capacity may be used for rest, family or personal development rather than increased output. |
+
+Example (illustrative, not an empirical finding): a person with specialist knowledge who cannot commit to a fixed schedule chooses an asynchronous advisory activity. AI prepares a concise, accessible briefing and captures the person's suggestions with their approval. A colleague owns follow-up and keeps commitments within the person's chosen limits. The person can decline, pause or change the task without penalty. Success is whether this creates a sustainable opportunity the person actually wants, not how many tasks are completed.
+
+#### Four forms of opportunity
+
+- **Restoration:** regain a personally valued activity that became inaccessible.
+- **Preservation:** retain an opportunity at risk, with a credible longitudinal comparison.
+- **New access:** make a previously unavailable activity feasible.
+- **Released capacity:** gain participant-controlled usable time or energy for a personally chosen purpose, including rest.
+
+These trajectories may overlap. Measure baseline accessibility, chosen goals, actual access, persistence, meaningful influence, fatigue and recovery, human repair effort, remuneration where relevant, and impacts on colleagues and carers. Compare credible existing accessible support, supported employment where chosen, ordinary AI assistance, and the proposed adapted workflow. No essential support is withdrawn. Record harms and refusals without interpreting them as failure by the person.
+
+#### Safeguards and research path
+
+Co-design with people with lived experience and representatives of disability, workers, employers, educators and support organisations as relevant. Make consent and complaint routes accessible and independent; pay co-researchers fairly. Collect support preferences rather than diagnoses by default. Never use interaction or output records to infer health, employability, benefit eligibility or work capacity. Ensure appropriate labour, privacy, compensation and benefits review before implementing any real arrangement. Minors and health-data research require separate safeguards and ethics determination.
+
+The proposed Study C should first test feasibility and accessibility with consenting adults on low-stakes chosen activity; preregister the comparative design with independent methods and affected-person input. No claims of employment or wellbeing efficacy precede evidence. Negative outcomes — including pressure to participate, fatigue, surveillance, displaced human support, unfair pay, exclusion or hidden work transferred to others — require independent review and remediation. The rights to refuse, receive support and define one's own future remain unconditional.
+
+
 The programme retains six distinct value questions: needs and distribution; intergenerational learning; epistemic inclusion; sustainable resources; useful innovation; freedom and agency. These are not one score. People with fluctuating capacity should have meaningful choices about pacing, interaction modality, assistance and withdrawal. People who do not wish to contribute retain their dignity and access to appropriate support.
 
 Public research design must avoid equating cultural diversity with geography, language with competence, or diagnosis with skill. Recruit with community and disability-led partners where relevant. Respect local knowledge governance and compensation. People affected by systems without participating in an episode, including workers, carers, customers and communities, have relevant interests. Environmental impacts should be represented by appropriate evidence.
@@ -127,3 +162,8 @@ The programme welcomes concrete evidence that ordinary practices work better. A 
 - Bastani et al. (2025), [10.1073/pnas.2422633122](https://doi.org/10.1073/pnas.2422633122) and [affiliation correction](https://doi.org/10.1073/pnas.2518204122).
 
 This book is a new condensed editorial interpretation of public sources and the public-safe RC1 research direction. Literature appraisal remains targeted, not systematic. It is neither a substitute for primary literature nor the complete research dossier.
+
+## Further reading: human opportunity research tracks
+
+- [Capacity-adapted participation — research proposal](https://github.com/froekjaer/collaborative-intelligence/blob/84b51789a060007d86ed8443f7c02887cdde6632/research/CAPACITY_ADAPTED_PARTICIPATION_01.md)
+- [Neuroinclusion and youth capabilities — research proposal](https://github.com/froekjaer/collaborative-intelligence/blob/84b51789a060007d86ed8443f7c02887cdde6632/research/NEUROINCLUSION_YOUTH_CAPABILITIES_01.md)
