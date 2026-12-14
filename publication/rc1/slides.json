@@ -1,0 +1,131 @@
+{
+  "title": "Collaborative Intelligence",
+  "role": "01 / Research programme",
+  "status": "V2 RC1 \u2014 research candidate",
+  "color": "#2775B8",
+  "accent": "#7DD3FC",
+  "tagline": "Better outcomes through accountable human\u2013AI collaboration",
+  "source": "https://github.com/froekjaer/collaborative-intelligence/blob/fab97b53598a6e2e0e22895e33f379ee24e7d225/README.md",
+  "sources": [
+    [
+      "Programme baseline",
+      "https://github.com/froekjaer/collaborative-intelligence/blob/fab97b53598a6e2e0e22895e33f379ee24e7d225/README.md"
+    ],
+    [
+      "Authority map",
+      "https://github.com/froekjaer/collaborative-intelligence/blob/fab97b53598a6e2e0e22895e33f379ee24e7d225/AI_CONTEXT.md"
+    ],
+    [
+      "Hybrid intelligence",
+      "https://doi.org/10.1109/MC.2020.2996587"
+    ],
+    [
+      "COHUMAIN",
+      "https://doi.org/10.1111/tops.12679"
+    ],
+    [
+      "Human\u2013AI synergy, 2024",
+      "https://doi.org/10.1038/s41562-024-02024-1"
+    ],
+    [
+      "AutoAnalysis, 2026 preprint",
+      "https://arxiv.org/abs/2610.42001"
+    ],
+    [
+      "Correlated errors",
+      "https://proceedings.mlr.press/v267/kim25e.html"
+    ]
+  ],
+  "deck": [
+    [
+      "The research question",
+      "When does collaboration improve outcomes?",
+      [
+        [
+          "Purpose",
+          "Improve justified understanding and decisions."
+        ],
+        [
+          "Human opportunity",
+          "Expand meaningful options without making rights conditional."
+        ],
+        [
+          "Testability",
+          "Measure the advantage over credible alternatives."
+        ]
+      ]
+    ],
+    [
+      "Augmentation and synergy differ",
+      "External literature cautions against universal synergy",
+      [
+        [
+          "Augmentation",
+          "Compare the team with a human working alone."
+        ],
+        [
+          "Synergy",
+          "Compare the team with the stronger standalone performer."
+        ],
+        [
+          "Design implication",
+          "Test task-specific capability, feedback and burden."
+        ]
+      ]
+    ],
+    [
+      "Six candidate mechanisms",
+      "Each has a rival explanation",
+      [
+        [
+          "Complementarity",
+          "Allocate by measured competence."
+        ],
+        [
+          "Grounding and dissent",
+          "Share state, repair misunderstandings and challenge claims."
+        ],
+        [
+          "Learning and authority",
+          "Measure transfer, actual control and outcome feedback."
+        ]
+      ]
+    ],
+    [
+      "Four coordinated studies",
+      "Independent comparison before validation",
+      [
+        [
+          "A \u2014 Decision quality",
+          "Matched ordinary workflows, strong AI and critic-designed controls."
+        ],
+        [
+          "B \u2014 Delegation",
+          "Mature cumulative controls and equivalent entitlements."
+        ],
+        [
+          "C / D \u2014 People and reality",
+          "Opportunity, learning, usable time, verified outcomes."
+        ]
+      ]
+    ],
+    [
+      "The programme can lose",
+      "A negative result is a valuable result",
+      [
+        [
+          "Fair comparison",
+          "Freeze tasks, budgets, margins and independent graders."
+        ],
+        [
+          "Failure condition",
+          "A simpler comparator matches or outperforms the proposed method."
+        ],
+        [
+          "Status",
+          "RC1 is a research candidate. Empirical and human review gates remain open."
+        ]
+      ]
+    ]
+  ]
+}

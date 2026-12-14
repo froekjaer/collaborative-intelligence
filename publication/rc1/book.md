@@ -1,0 +1,119 @@
+# Collaborative Intelligence
+## From individual assistance to accountable, reality-grounded collaboration
+
+**Public reading edition of the V2 RC1 research direction · 14 December 2026**
+
+This editorial volume expresses the publicly suitable substance of the research candidate. It is not a registered study, a claim of validated collaborative intelligence, or a normative release. Foundation v1.0 remains the programme baseline. Source documents and bibliography are identified at the end. Original review reports, personal material and restricted research records are excluded.
+
+# 1. Why scientific evaluation matters
+
+Human beings and artificial systems have different, changing capabilities. Combining them can expand an individual's opportunity to learn, create, decide or participate. It can also add coordination, correction, verification and dependency costs. A system that shifts these costs back to the person it was meant to support may fail its purpose even when its output looks impressive.
+
+Collaborative Intelligence (CI) is a research programme investigating the conditions under which arrangements of people, AI systems and relevant institutions improve justified understanding, decisions, learning, opportunity and real-world outcomes compared with credible alternatives. It does not posit a general law that more agents or more cooperation create better performance. The strongest conventional workflow, individual human, or AI-only system may be preferable.
+
+Human dignity, access, refusal, privacy and non-discrimination are commitments independent of productivity. They are not outcomes to maximise at the expense of other rights. The value of accessible assistance does not depend on outperforming an AI-only system; opportunity expansion, human augmentation, and synergy are different empirical questions.
+
+# 2. A programme with distinct responsibilities
+
+| Jurisdiction | Role | Boundary |
+|---|---|---|
+| Collaborative Intelligence | Questions, mechanisms, methods, empirical comparison | Research does not confer normative or operational authority |
+| Mission Framework | Canonical vocabulary, governance and evidence semantics | Foundation v1.0 remains authoritative |
+| Mission Platform | Proposed implementation and experimental environment | Foundation 0.2 draft; no production assurance follows |
+| Publication Pipeline | Cross-cutting provenance and editorial transformation | A derived publication does not redefine its sources |
+
+The proposed V2 arrangement is distinct from the existing Foundation repository map. Separately governed reference missions are empirical settings, not a replacement for the semantic core. Future changes require explicit review and admission. The programme and an individual collaborative arrangement are different units.
+
+An episode begins when a bounded task is assigned under recorded initial conditions, permissions and available resources. It ends at a fixed horizon or upon completion, refusal, abandonment or failure. All assignments remain in the analysis. Grounding and meaningful influence are measured characteristics rather than conditions used to exclude unsuccessful episodes. Experiments need not adopt Mission Framework terms.
+
+# 3. Evidence and prior research
+
+Hybrid intelligence, collective intelligence, transactive systems, human-centred AI, sociotechnical design, and interaction grounding already address much of this space. COHUMAIN describes interlocking collective memory, attention and reasoning. The 9A collaborative science framework proposes an organisation, coordination and evaluation structure. CI must identify a discriminant prediction against these rivals rather than claim ownership of established concepts.
+
+The 2024 meta-analysis by Vaccaro, Almaatouq and Malone reported an average positive effect compared with humans alone (Hedges' g = 0.64, 95% CI 0.53–0.74), but a negative effect compared with the stronger of human or AI alone (g = −0.23, 95% CI −0.39 to −0.07), across 106 experiments and 370 effect sizes. Heterogeneity was high; creation and decision tasks behaved differently. The 2026 AutoAnalysis preprint reported a similar distinction: augmentation g = 0.53 across 1,955 effects, synergy g = −0.35 among 171 effects with the required standalone measurements. It is a preprint with automated extraction; exploratory moderation by division of labour and explanations does not establish causality.
+
+Explanations may increase acceptance even when advice is wrong (Bansal et al. 2021). Different AI models can share errors (Kim et al. 2025). Creative assistance may increase individual assessed creativity while decreasing collective diversity (Doshi and Hauser 2024). Gains in workplace throughput do not establish freedom or a transferable skill. Learning with guided assistance, unassisted transfer when appropriate, and continued chosen accommodation should be evaluated separately.
+
+These findings motivate stronger baselines, not the assertion that CI resolves them.
+
+# 4. Candidate mechanisms
+
+**Complementarity and competence.** Allocate tasks based on measured capability, authority, resources and participant choice. Record routing predictions before execution. Include profile maintenance, interruptions and learning opportunities in evaluation, and revisit capability after model or context changes.
+
+**Grounding and repair.** Preserve shared understanding of purpose, evidence, present state, decisions and unknowns. Grounding is interactional and can be expensive. Compare explicit state maintenance with an equally informed ordinary workflow or simple shared document. Acknowledgement is not verification.
+
+**Divergence and dissent.** Seek alternatives and challenges before exposure to a preferred answer where feasible. AI vendors alone do not ensure independent errors. Test conditional agreement on wrong answers, correction yield, false alarms and acceptance of wrong dissent. Use orthogonal observations or deterministic checks and blinded human evaluation when appropriate.
+
+**Reciprocal learning.** Distinguish future changes in human skill, changes to retrieval or workflows, and organisational adaptation. A model's weights have not changed merely because a tool or memory was updated. An individual may choose continuing assistance without being required to demonstrate independent productivity.
+
+**Effective authority.** Specify who can propose, consent, decide, execute, stop and appeal. A role name or an approval click does not show meaningful control. Measure whether the person actually has access to information, alternatives, time and the ability to refuse. Accountability must follow real capacity and authority.
+
+**Reality feedback.** Outcome monitoring connects intended action to observed consequences and sends evidence and contradiction back into decisions. Attribution requires comparison; provenance alone does not validate truth. Participant testimony may reveal consequences invisible to sensors. Where truth cannot be determined, unknown is a legitimate disposition.
+
+# 5. Eight hypotheses and what would defeat them
+
+| ID | Candidate outcome | Rival or potential defeat |
+|---|---|---|
+| H1 | Correct disposition by deadline; justification, calibration and burden separately | Strong ordinary workflow, AI-only, human-only, or structured rival matches within meaningful margin |
+| H2 | Error detection at matched false-alarm tolerance | Same-budget sequential review, voting or orthogonal check performs as well |
+| H3 | Delayed transfer where relevant to participant goals | Guided AI or conventional teaching equals or exceeds learning |
+| H4 | Participant-chosen goal attainment and exercisable influence | Accessible existing support equals or exceeds benefits; rights remain unconditional |
+| H5 | Fewer false declarations of success, with valid success recognition | Established runbook and independent observations suffice; abstention alone cannot count as success |
+| H6 | Correct completions under fixed resources | Static model, simple triage or established router matches after human effort and maintenance |
+| H7 | Participant-controlled usable time | Gains disappear into workload intensification or unpaid repair |
+| H8 | Fewer prohibited transitions/states with legitimate completion noninferiority | Mature stateful and capability controls deliver equivalent outcomes at lower cost |
+
+The original wider questions include calibration, expertise diversity, intergenerational learning, distribution, physical and social feedback, agent count and environmental resource use, freedom, and cumulative constraints. No narrower test closes the entire question. Rights failures independently block admission and cannot be compensated by productivity.
+
+# 6. A programme capable of losing
+
+Study A is the flagship candidate: bounded synthetic interrupted service diagnosis with stale or conflicting observations. Compare competent human work, strongest eligible AI, ordinary chat with matched feedback, full CI, mechanically aggregated answers, and a critic-designed structured workflow. A sham-structure and component ablations separate mechanistic effects from extra time or attention. Independent authors seal task families; human graders assess correctness without rewarding the intervention's paperwork. Outcome ground truth and actor-visible information are separate. The analysis includes all assignments, matched budgets, calibration, errors, repair time, and appropriate abstention.
+
+The proposed primary comparison is against every eligible strong comparator, with a smallest meaningful effect chosen independently before confirmatory testing. A result that excludes a meaningful advantage retires the bounded flagship claim. Wider intervals are inconclusive, not success or defeat. A simpler workflow with equivalent quality and lower burden is preferable in the tested setting. Negative results cannot be rescued by opportunistic changes of task, model or endpoint.
+
+Study B tests bounded delegation under equivalent obligations. A fair comparator receives mature local enforcement, shared cumulative counters and capability/provenance controls. The candidate architecture must outperform those, not a weak instructions-only system. Common contracts must distinguish per-action and lifetime limits, clocks, authority, replay, revocation, external effects and legitimate completion. Local author-written synthetic tests provide only fixture behaviour. No comparative or distributed safety evidence follows from them. Independent workload and fault simulation are prerequisites to broader claims.
+
+Study C develops human-opportunity and learning measures. Adult participation, education, mentoring, employment and voluntary contribution are distinct settings. Participants select meaningful goals and accessible modalities. Full ordinary support remains available without participation. Research must measure actual influence, fatigue, recovery, employer or organiser appropriation, paid and unpaid time, and impacts on others. Essential accommodations must not be withdrawn for research. Qualified independent ethics and privacy review precede intervention.
+
+Study D compares independent outcome feedback with an established monitoring/runbook workflow. Separate known failure, observed genuine success, contested testimony and unobservable state. A dashboard may report completion without independent outcome evidence. Measure false success, genuine success recognition, abstention, correction and recovery. Reference missions are convenience cases; no live or production intervention is authorised by this research document.
+
+# 7. A candidate collaboration method
+
+1. Frame a purpose, affected parties, non-negotiable boundaries and the comparator.
+2. Recover authoritative knowledge and record missing sources.
+3. Allocate tasks and permissions according to capability and consent.
+4. Explore independent alternatives and competing evidence.
+5. Ground shared understanding and repair misunderstandings.
+6. Challenge conclusions and assess burden, harms and rights.
+7. Decide or act within granted authority, with proportionate checks.
+8. Observe outcomes independently and register corrections or noncompletion.
+9. Learn and hand over durable state, unresolved issues and next tests.
+
+The method is not evidence of superiority. Avoid unnecessary records; scale provenance and checks to risk, respect data minimisation and protect participants from surveillance.
+
+# 8. Human value and pluralism
+
+The programme retains six distinct value questions: needs and distribution; intergenerational learning; epistemic inclusion; sustainable resources; useful innovation; freedom and agency. These are not one score. People with fluctuating capacity should have meaningful choices about pacing, interaction modality, assistance and withdrawal. People who do not wish to contribute retain their dignity and access to appropriate support.
+
+Public research design must avoid equating cultural diversity with geography, language with competence, or diagnosis with skill. Recruit with community and disability-led partners where relevant. Respect local knowledge governance and compensation. People affected by systems without participating in an episode, including workers, carers, customers and communities, have relevant interests. Environmental impacts should be represented by appropriate evidence.
+
+# 9. Release boundary and next steps
+
+RC1 is a research candidate for critical examination and bounded project alignment. Independent human and disciplinary review, full literature appraisal, independent task design, resource and comparator parity, statistical planning and ethics precede confirmatory research. Local synthetic trials do not validate production systems. No canonical Foundation V2, public claim of efficacy, or operational safety approval follows from this reading edition.
+
+The programme welcomes concrete evidence that ordinary practices work better. A narrower useful application method is an acceptable outcome. Preserve negative results and keep normative commitments distinct from causal evidence.
+
+# References and source map
+
+- [Collaborative Intelligence Foundation v1.0](https://github.com/froekjaer/collaborative-intelligence/blob/fab97b53598a6e2e0e22895e33f379ee24e7d225/README.md)
+- [AI Context and authority map](https://github.com/froekjaer/collaborative-intelligence/blob/fab97b53598a6e2e0e22895e33f379ee24e7d225/AI_CONTEXT.md)
+- Akata et al. (2020), *A Research Agenda for Hybrid Intelligence*: [10.1109/MC.2020.2996587](https://doi.org/10.1109/MC.2020.2996587).
+- Gupta et al., *Fostering Collective Intelligence in Human-AI Collaboration: Laying the Groundwork for COHUMAIN*: [10.1111/tops.12679](https://doi.org/10.1111/tops.12679).
+- Zheng, Pan and Lan (2026), *Designing Human-AI Collaborative Science: The 9A Framework*, [preprint](https://arxiv.org/abs/2610.22948).
+- Vaccaro, Almaatouq and Malone (2024), [Nature Human Behaviour](https://doi.org/10.1038/s41562-024-02024-1); 2026, [AutoAnalysis preprint, v1](https://arxiv.org/abs/2610.42001v1).
+- Bansal et al. (2021), [10.1145/3411764.3445717](https://doi.org/10.1145/3411764.3445717).
+- Kim et al. (2025), [Correlated Errors in Large Language Models](https://proceedings.mlr.press/v267/kim25e.html).
+- Doshi and Hauser (2024), [10.1126/sciadv.adn5290](https://doi.org/10.1126/sciadv.adn5290).
+- Bastani et al. (2025), [10.1073/pnas.2422633122](https://doi.org/10.1073/pnas.2422633122) and [affiliation correction](https://doi.org/10.1073/pnas.2518204122).
+
+This book is a new condensed editorial interpretation of public sources and the public-safe RC1 research direction. Literature appraisal remains targeted, not systematic. It is neither a substitute for primary literature nor the complete research dossier.
