@@ -34,6 +34,10 @@ I Danmark bør forsøg bygge på eksisterende muligheder for deltid, fastholdels
 
 Foundation v1.0 bevares som historisk og normativ reference. Uafhængig kritik, registrerede sammenligninger, etik og effektmåling er nødvendige.
 
+## Dansk pilotoplæg
+
+[DK-PILOT-01: Deltagelse på egne præmisser](https://froekjaer.github.io/collaborative-intelligence/da/pilot/) foreslår syntetiske sikkerheds- og tilgængelighedstests først, derefter en særskilt godkendt gennemførlighedsafprøvning og uafhængig sammenligning med eksisterende dansk støtte. Ingen igangsættelse er godkendt.
+
 # Kilder og videre læsning
 
 - [Programme baseline](https://github.com/froekjaer/collaborative-intelligence/blob/fab97b53598a6e2e0e22895e33f379ee24e7d225/README.md)
